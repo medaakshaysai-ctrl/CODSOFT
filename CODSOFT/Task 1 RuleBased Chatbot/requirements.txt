@@ -1,0 +1,4 @@
+No external libraries required.
+
+Python Version:
+Python 3.10+
